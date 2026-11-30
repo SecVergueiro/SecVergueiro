@@ -9,6 +9,7 @@ Desenvolvedor Android e full-stack. Kotlin e Jetpack Compose no mobile; TypeScri
 
 | Projeto | O que resolve | Stack |
 | --- | --- | --- |
+| [Frequência](https://github.com/SecVergueiro/frequencia-android) | App Android que controla faltas e taxa de presença por disciplina e lembra das aulas. Código em camadas (dados, domínio, UI), 32 testes na JVM e 91 instrumentados. | Kotlin, Jetpack Compose, Room, WorkManager |
 | [TranskriptorSec](https://github.com/SecVergueiro/transkriptorsec) | Transcrição de áudio com Whisper rodando no navegador (WebGPU, com queda para WASM). O áudio não sai da máquina. | Next.js, TypeScript, Web Workers |
 | [SMT Pulse](https://github.com/SecVergueiro/smt-pulse) | Controle de produção por lotes numa linha SMT que não deixa pular etapa, com cálculo de OEE. | Angular, NestJS, PostgreSQL, Prisma |
 | [Queimadas AM](https://github.com/SecVergueiro/queimadas-am-sec) | Painel de focos de calor no Amazonas com dados abertos do INPE; dado ausente aparece como "sem dado", nunca como zero. | Angular, TypeScript, Vitest |
