@@ -1,45 +1,40 @@
 # Isaque Vergueiro
 
-### Desenvolvimento full-stack · automação de processos · IA aplicada
+Desenvolvedor Android e full-stack. Kotlin e Jetpack Compose no mobile; TypeScript, React e Python na web; IA aplicada (LLM e RAG) e automação de processos.
 
-Construo aplicações que conectam interfaces, APIs, dados e processos reais de negócio. Gosto de transformar regras operacionais pouco claras em software testável, documentado e útil para quem trabalha com ele.
-
-📍 Manaus, AM · aberto a oportunidades presenciais, híbridas e remotas no Brasil  
+📍 Manaus, AM · aberto a remoto ou mudança para Campinas ou São Paulo
 🔗 [Portfólio](https://vergueiroportfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/isaquevergueiro/) · [E-mail](mailto:secvergueiro@gmail.com)
 
-> **In English:** Full-stack developer focused on business automation and applied AI. I build web applications, APIs and integrations with an emphasis on reliability, clear documentation and practical outcomes.
+## Projetos
 
-## Projetos em destaque
-
-| Projeto | O que demonstra | Tecnologias |
+| Projeto | O que resolve | Stack |
 | --- | --- | --- |
-| [SisVac 2.0](https://github.com/SecVergueiro/sisvac-cecon) | Gestão de férias e afastamentos com regras de negócio, controle de acesso, geração de PDF e testes. | Next.js, NestJS, PostgreSQL, Supabase |
-| [TranskriptorSec](https://github.com/SecVergueiro/transkriptorsec) | Transcrição com modelo de IA executado no navegador, preservando o áudio no dispositivo. | Next.js, TypeScript, WebGPU, Web Workers |
-| [SMT Pulse](https://github.com/SecVergueiro/smt-pulse) | MVP de rastreabilidade e indicadores de produção para linha SMT, com registros persistidos e cálculo de OEE. | Angular, NestJS, PostgreSQL, Prisma |
-| [Queimadas AM](https://github.com/SecVergueiro/queimadas-am-sec) | Painel de dados abertos do INPE com tratamento explícito de dados ausentes e testes do parser. | Angular, TypeScript, Vitest |
-| [BaaS Lera Box](https://github.com/SecVergueiro/desafio-tecnico-vba-baas) | Desafio técnico de plataforma financeira com checkout, Pix, carteira e proteção contra transações duplicadas. | React, NestJS, MySQL, Docker |
+| [TranskriptorSec](https://github.com/SecVergueiro/transkriptorsec) | Transcrição de áudio com Whisper rodando no navegador (WebGPU, com queda para WASM). O áudio não sai da máquina. | Next.js, TypeScript, Web Workers |
+| [SMT Pulse](https://github.com/SecVergueiro/smt-pulse) | Controle de produção por lotes numa linha SMT que não deixa pular etapa, com cálculo de OEE. | Angular, NestJS, PostgreSQL, Prisma |
+| [Queimadas AM](https://github.com/SecVergueiro/queimadas-am-sec) | Painel de focos de calor no Amazonas com dados abertos do INPE; dado ausente aparece como "sem dado", nunca como zero. | Angular, TypeScript, Vitest |
+| [SisVac 2.0](https://github.com/SecVergueiro/sisvac-cecon) | Gestão de férias e afastamentos no setor público, com controle de acesso por hierarquia e PDF. | Next.js, NestJS, PostgreSQL, Supabase |
+| [BaaS Lera Box](https://github.com/SecVergueiro/desafio-tecnico-vba-baas) | Desafio técnico de plataforma financeira integrada a um gateway sandbox. | React, NestJS, MySQL |
+| [Fila de operações com IA](https://github.com/SecVergueiro/operacoes-ai-native) | Desafio técnico: 96 mensagens de 16 clientes viram atendimentos priorizados; a IA sugere e a pessoa confirma, com validadores a cada rodada. | JavaScript, IA aplicada |
 
-Cada repositório documenta o problema, as decisões técnicas e o estado atual da solução. Os projetos públicos demonstram abordagens diferentes; não representam sistemas internos da empresa onde trabalho.
+## Experiência
 
-## Experiência em produtos e operações
+Estagiário de desenvolvimento na AIONS Corp, de fev. a nov. de 2026:
 
-Atuo na **AIONS** como **estagiário de desenvolvimento**, com responsabilidades de desenvolvimento full-stack, integrações e automação. Entre as entregas e contribuições documentadas estão:
+- validador de remessas Pix/CNAB240 em TypeScript: 44 tipos de inconsistência em três níveis de gravidade, usado em 76 remessas de folha de 23 contratos, regras testadas em Vitest;
+- mais de 20 fluxos em n8n integrando Monday.com e APIs REST e GraphQL, alguns com leitura de documentos por IA;
+- ITs Hub (React, TypeScript, Supabase), em produção em três setores, com análise por IA e busca semântica com embeddings;
+- auditoria de pessoal que cruza TOTVS RM e Monday.com em PostgreSQL e mostra só as exceções.
 
-- Aplicações web e mobile para processos internos, do levantamento de requisitos à implementação, testes e documentação.
-- Validação preventiva de remessas CNAB240/Pix com regras testáveis, comparação histórica e trilha de auditoria.
-- Criação e manutenção de mais de 20 workflows de automação e integração entre sistemas.
-- Uso de IA como apoio a fluxos operacionais, preservando revisão humana e rastreabilidade das decisões.
+Não publico código nem dados internos da AIONS.
 
-Projetos compartilhados são apresentados como colaboração. Não publico código, dados ou detalhes internos da AIONS neste perfil.
+## Ferramentas
 
-## Ferramentas com que trabalho
+- **Android:** Kotlin, Jetpack Compose, Room, WorkManager, testes JVM e instrumentados.
+- **Web:** TypeScript, React, Next.js, Angular, Node.js, NestJS, Python e Django.
+- **Dados:** PostgreSQL, Supabase, Prisma.
+- **IA e automação:** LLMs, RAG, embeddings, LangChain, LangGraph, n8n, Google Apps Script, webhooks, APIs REST e GraphQL.
+- **Qualidade e entrega:** Vitest, Jest, Playwright, Docker e GitHub Actions.
 
-- **Front-end:** TypeScript, JavaScript, React, Next.js, Angular, HTML e CSS.
-- **Back-end e dados:** Python, Node.js, NestJS, Django, Flask, APIs REST/GraphQL, PostgreSQL, SQL, Supabase e Prisma.
-- **Automação e IA:** n8n, Apps Script, LLMs, RAG, LangChain, LangGraph e integrações por webhooks.
-- **Qualidade e entrega:** Git, Docker, GitHub Actions, Jest, Vitest e documentação técnica.
-- **Mobile:** Kotlin e Android nativo em projeto pessoal; Flutter em desenvolvimento de aplicação corporativa.
+**Formação:** ADS na Fametro (conclusão em dez. de 2026) · Ciência da Computação na Fametro (4º período).
 
-**Formação:** Tecnólogo em Análise e Desenvolvimento de Sistemas — Centro Universitário Fametro, concluído em junho de 2026.
-
-Se algum projeto chamou sua atenção, vale abrir o repositório: o README de cada um explica o que funciona, o que está em evolução e por quê.
+> **In English:** Android and full-stack developer (Kotlin, Jetpack Compose, TypeScript, Python), working with applied AI (LLM, RAG) and process automation. Open to remote roles.
